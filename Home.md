@@ -8,8 +8,8 @@ Students are invited to contribute to this wiki. It contains wiki pages for the 
 * If these pages are empty we will hand out empty pages.
 
 The pages in this wiki are:
-* [Practice Exam 1 Handout](Practice-Exam-1-Handout)
-* [Final Exam 1 Handout](Final-Exam-1-Handout)
+* [Practice Exam Handout](Practice-Exam-Handout)
+* [Final Exam Handout](Final-Exam-Handout)
 
 
 Of course, the normal rules for editing public documents at a university apply. We reserve the right to edit the document if it contains offensive or unsuitable content.

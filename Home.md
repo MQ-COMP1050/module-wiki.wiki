@@ -1,5 +1,5 @@
 # Practice and Final Exam Handouts
-Students are invited to contribute this wiki. It contains for the final exam a wiki page as a markdown file.
+Students are invited to contribute to this wiki. It contains wiki pages for the practice exam and the final exam as markdown files.
 
 * We will print the first 2 pages on print them on paper.
 * The printed pages will be handed out at the respective exam.

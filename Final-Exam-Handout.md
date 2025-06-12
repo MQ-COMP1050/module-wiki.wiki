@@ -1,15 +1,31 @@
-Waterfall method: 1. Requirement Gathering, Design, Implementation, Verification, Deployment, Maintenance
+### SDLC (SOFTWARE DEVELOPMENT LIFE CYCLE)
 
-Prototyping is rapid throwaway program w evolutionary prototyping 
+**Process model** (like an instruction)
+- a reference set of ***best practices*** that can be used for both process ***improvement*** and process ***assessment*** does not define a process, but its ***characteristics***
 
-V model (tests): User acceptance, system, integration, unit testing
+**Process** (actually do things)   a sequence of steps performed for a given purpose”
+- ***the set of activities*** performed to ***develop, maintain, and deliver*** a software solution
 
-**Agile is the mot common one!!**
+### Models
+
+**Waterfall**: Requirement Gathering, Design, Implementation, Verification, Deployment, Maintenance
+
+**Prototyping** (Iterative model) is rapid throwaway program w evolutionary prototyping
+ 
+**Spral** - planning objectives or identify alternative solutions, a risk analysis and resovling, develop the next level of the product, plan the next stage phase
+
+**RAD(Rapid application Development)** The rapid application development is you split the system into submodules into modules, and develop them separately and then you put them together.
+
+**V model (tests)**: User acceptance, system, integration, unit testing
+
+### Agile
+
+**Agile is the most common one!!** 12 Principles  
 1. Our highest priority is to satisfy the customer through early and continuous delivery of valuable software
 2. Welcome changing requirements, even ate in development. Agile process harness change for the customer’s competitive advantage
 3. Deliver working software frequently from a couple of weeks to a couple of months, with a preference to the shorter timescale
 4. Business people and developers must work together daily throughout the project
-5. Build projects around motivated individuals. Give them the environment  and support they need, and trust them to get the job done. 
+5. Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done. 
 6. The most efficient and effective method of conveying information to and within a development team is face-to-face conversation
 7. Working software is the primary measure of progress
 8. Agile processes promote sustainable development. The sponsors, developers and users should be able to maintenance a constant pace indefinitely
@@ -18,17 +34,36 @@ V model (tests): User acceptance, system, integration, unit testing
 11. The best architectures, requirements and designs emerge from self organizing teams
 12. At regular intervals the team reflects on how to become more effective then tunes and adjusts its behavior accordingly.
 
-Common practices consist of Scrum meetings, sprints, paid programing, retrospectives, coding standards
+**Common practices** consist of Scrum meetings, sprints, pair programming, retrospectives, coding standards, refactoring, Test-First and Test-Driven Development
 
-Scrum roles; Project owner, Scrum master, Customer, Team
+**Scrum roles**: Project owner(chooses and prioritises features), Scrum master(track the team and removes blockers), Customer(feedback), Team(builds and tests features).  
 
-User stories; As a ROLE I want to GOAL so that BENEFIT
+**Scrum board**: Backlog view(all tasks), Sprint view(current), includes ToDo, InProgress, Done.
 
-Acceptance criteria; GIVEN... WHEN... THEN...
+**KANBAN** (more flexible):[Cardboard, billboard] Backlog → To Do → In Progress → Review → Done.
 
-Github is a control system that is distributed NOT localized | Git is the application, GitHub is a way to view/interact
+### Requirements
+**Functional** a feature or function that the system must perform.
 
-Git commands; git clone _url dir_| git add _file(s)_ | git commit | git status | git diff | git help _command_ | git pull | git push | git branch | git init | git reset | git checkout | git merge | git log | git tag
+**Non-functional** quality or performance. HOW WELL the system does(how fast, how secure, how many users, how hot...)
+
+**Acceptance criteria**: ***GIVEN... WHEN... THEN...*** Detailed conditions that ensure that the requirements are met.
+**DoD** AC is part of dod. Establishes the criteria user story must meet, To be ready for release and deployment, Checklist, acceptance gate
+Element: Acceptance Criteria Met, Unit Tests Passed, Code Reviewed, Product Owner Acceptance
+
+**User stories**: As a ROLE I want to GOAL so that BENEFIT
+
+**Use case**: capture requirement, describe how users will perform tasks. Shows system behaviour from the user’s point of view.
+A simple sequence of steps that starts with a user’s goal and ends when the goal is completed. 
+Elements: Actor, Stakeholder, Primary Actor, Preconditions, Triggers, Main success scenarios [Basic Flow], Alternative paths [Alternative Flow]
+
+**Structure**: Theme = the big picture goal→ Made up of multiple Epic → Each Epic contains multiple Stories -> subtasks
+
+### Version Control
+
+**Github** is a control system that is distributed NOT localized | **Git** is the application, GitHub is a way to view/interact
+
+**Git commands**: git clone _url dir_| git add _file(s)_ | git commit | git status | git diff | git help _command_ | git pull | git push | git branch | git init | git reset | git checkout | git merge | git log | git tag
 
 Debugging methods; hand tracing | Using print statements | Debugger
 

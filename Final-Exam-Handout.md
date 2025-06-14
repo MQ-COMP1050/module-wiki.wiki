@@ -1,3 +1,6 @@
+### SE
+**Defintion**
+- Software Engineering (SE) is the systematic application of engineering principles to develop software in a reliable and efficient manner.
 ### SDLC (SOFTWARE DEVELOPMENT LIFE CYCLE)
 
 **Process model** (like an instruction)

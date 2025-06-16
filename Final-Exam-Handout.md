@@ -67,18 +67,18 @@ Test Driven Development (TDD) is writing a test to fail, write the minimum code,
 
 Definition of Done (DoD; Criteria to determine whether a task is actually completed | Defined by the team 
 
-**Testing Techniques**  
+### Testing Techniques 
 - Black-box testing: input/output only
 - White-box testing: internal logic (if, loops) 
 
-**Key Testing Types**  
+### Key Testing Types 
 - Unit testing: tests smallest units (funcs/methods) 
 - Integration testing: tests module interactions  
 - System testing: tests full system vs requirements  
 - Acceptance testing: does system meet user needs?   
 - Regression testing: new changes - break anything?
 
-**Code Coverage Types**  
+### Code Coverage Types 
 - Line: have all lines run at least once?  
 - Branch: have both true/false paths run?  
 - Path: all code paths incl. loops/branches?  

@@ -13,7 +13,7 @@
 
 **Prototyping** (Iterative model) is rapid throwaway program w evolutionary prototyping
  
-**Spral** - planning objectives or identify alternative solutions, a risk analysis and resovling, develop the next level of the product, plan the next stage phase
+**Spiral** - planning objectives or identify alternative solutions, a risk analysis and resovling, develop the next level of the product, plan the next stage phase
 
 **RAD(Rapid application Development)** The rapid application development is you split the system into submodules into modules, and develop them separately and then you put them together.
 
@@ -66,6 +66,24 @@ Acceptance testing; tests if a system meets customer expectations | System testi
 Test Driven Development (TDD) is writing a test to fail, write the minimum code, run all tests, refactor code
 
 Definition of Done (DoD; Criteria to determine whether a task is actually completed | Defined by the team 
+
+**Testing Techniques**  
+Black-box testing: input/output only
+White-box testing: internal logic (if, loops) 
+
+**Key Testing Types**  
+- Unit testing: tests smallest units (funcs/methods) 
+- Integration testing: tests module interactions  
+- System testing: tests full system vs requirements  
+- Acceptance testing: does system meet user needs?   
+- Regression testing: new changes - break anything?
+
+**Code Coverage Types**  
+- Line: have all lines run at least once?  
+- Branch: have both true/false paths run?  
+- Path: all code paths incl. loops/branches?  
+- Function: was each function called?  
+- Condition: did each part of complex conditions (e.g. A && B) run both T/F?
 
 ### Unit Learning Outcomes (COMP1050)
 

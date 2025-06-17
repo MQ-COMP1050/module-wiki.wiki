@@ -67,6 +67,8 @@ Test Driven Development (TDD) is writing a test to fail, write the minimum code,
 
 Definition of Done (DoD; Criteria to determine whether a task is actually completed | Defined by the team 
 
+**System** = Is divided into subsytems - **Subsystem** = Can be divided up into packages - **Package** = divided up into classes - **Class** = functionality divided into different methods - **Distrubuted system** = is divided into clients and servers.
+
 Testing Techniques: Black-box testing: input/output only without knowing internal code - White-box testing: internal logic (if, loops) 
 
 ### Key Testing Types 

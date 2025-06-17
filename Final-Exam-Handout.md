@@ -72,8 +72,12 @@ Testing Techniques: Black-box testing: input/output only without knowing interna
 ### Key Testing Types 
 Unit testing: tests smallest units (funcs/methods) - Integration testing: tests module interactions - System testing: tests full system vs requirements - Acceptance testing: does system meet user needs? - Regression testing: new changes/break anything?
 
+**Testing artifacts** Test case: specific scenario - Test suite: group of cases - Test data: input values - Test config: how to run tests - Test result: pass/fail output
+
 ### Code Coverage Types 
 Line: have all lines run at least once? - Branch: have both true/false paths run? - Path: all code paths incl. loops/branches? - Function: was each function called? - Condition: did each part of complex conditions (e.g. A && B) run both T/F?
+
+**Code Review types** Peer Review = team review - Pair Programming = devs code together
 
 ### Unit Learning Outcomes (COMP1050)
 ULO1: Work with version control, configuration management, unit/regression testing, issue tracking, and debugging tools. ULO2: Create a project plan. ULO3: Create and analyse design models. ULO4: Make engineering tradeoffs. ULO5: Demonstrate an understanding of software engineering culture and form camaraderie. 

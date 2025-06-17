@@ -1,3 +1,6 @@
+***Unit Learning Outcomes (COMP1050)***
+ULO1: Work with version control, configuration management, unit/regression testing, issue tracking, and debugging tools. ULO2: Create a project plan. ULO3: Create and analyse design models. ULO4: Make engineering tradeoffs. ULO5: Demonstrate an understanding of software engineering culture and form camaraderie. 
+
 **Process model** (like an instruction) - a reference set of ***best practices*** that can be used for both process ***improvement*** and process ***assessment*** does not define a process, but its ***characteristics*** **Process** (actually do things)   a sequence of steps performed for a given purpose” - ***the set of activities*** performed to ***develop, maintain, and deliver*** a software solution
 
 **Waterfall**: Requirement Gathering, Design, Implementation, Verification, Deployment, Maintenance **Prototyping** (Iterative model) is rapid throwaway program w evolutionary prototyping **Spiral** - planning objectives or identify alternative solutions, a risk analysis and resovling, develop the next level of the product, plan the next stage phase **RAD(Rapid application Development)** The rapid application development is you split the system into submodules into modules, and develop them separately and then you put them together. **V model (tests)**: User acceptance, system, integration, unit testing
@@ -22,9 +25,7 @@ A simple sequence of steps that starts with a user’s goal and ends when the go
 
 **Test format**; ID | Objective | Environment | Steps | Expected outcome | Actual outcome | Pass/Fail status
 
-**Acceptance testing**; tests if a system meets customer expectations | **System testing**; Comprehensive testing of functional and non functional requirements | **Integration testing**; Tests combination of individual modules to form larger sub systems | **Unit testing**; tests individual program units such as functions or methods, in isolation
-
-**Test Driven Development (TDD)** is writing a test to fail, write the minimum code, run all tests, refactor code (Red -> Green ->Refactor)
+**Acceptance testing**; tests if a system meets customer expectations | **System testing**; Comprehensive testing of functional and non functional requirements | **Integration testing**; Tests combination of individual modules to form larger sub systems | **Unit testing**; tests individual program units such as functions or methods, in isolation **Test Driven Development (TDD)** is writing a test to fail, write the minimum code, run all tests, refactor code (Red -> Green ->Refactor)
 
 **DoD** Definition of Done (DoD; Criteria to determine whether a task is actually completed | Defined by the team |  DoD includes: Acceptance Criteria Met, Unit Tests Passed, Code Reviewed, Product Owner Acceptance DoD (user story)[for one task] checks if one feature is fully complete (tests passed, code reviewed, criteria met). DoD (sprint confirms) [for whole sprint or release] all stories in the sprint are done and the product is ready to release.
 
@@ -33,13 +34,7 @@ A simple sequence of steps that starts with a user’s goal and ends when the go
 **Testing Techniques**: Black-box testing: input/output only without knowing internal code - White-box testing: internal logic (if, loops) **Unit testing:** tests smallest units (funcs/methods) - **Integration testing:** tests module interactions - **System testing:** tests full system vs requirements - **Acceptance testing:** does system meet user needs? - **Regression testing:** new changes/break anything? **Testing artifacts** Test case: specific scenario - Test suite: group of cases - Test data: input values - Test config: how to run tests - Test result: pass/fail output **Test selection** Equivalence Class Partitioning (**ECP**):Group inputs into valid and invalid categories, and test one value from each group. |
 Boundary Value Analysis (**BVA**):Test the values at the edges (just below, on, and just above) of valid input ranges.
 
-**Code coverage types** - Line: have all lines run at least once? - Branch: have both true/false paths run? - Path: all code paths incl. loops/branches? - Function: was each function called? - Condition: did each part of complex conditions (e.g. A && B) run both T/F?
-
-**Statement Coverage**: Tests whether every line of code (statement) is executed at least once. | **Branch Coverage**:Tests whether every possible decision (true/false in if/else) is taken at least once.
-
-**Code Review types** Peer Review = team review - Pair Programming = devs code together - code walkthrough **Refactoring** improve code quality: no new feature; no change what the code does; often refactor after getting tests to pass
-
-**Cyclomatic Complexity** number of independent paths(if, while, for). **CC = E – N + 2**. E:edges. N:nodes. |. 1–5 = simple, 6–10 = moderate, 11+ = complex and risky
+**Code coverage types** - Line: have all lines run at least once? - Branch: have both true/false paths run? - Path: all code paths incl. loops/branches? - Function: was each function called? - Condition: did each part of complex conditions (e.g. A && B) run both T/F? **Statement Coverage**: Tests whether every line of code (statement) is executed at least once. | **Branch Coverage**:Tests whether every possible decision (true/false in if/else) is taken at least once. **Code Review types** Peer Review = team review - Pair Programming = devs code together - code walkthrough **Refactoring** improve code quality: no new feature; no change what the code does; often refactor after getting tests to pass **Cyclomatic Complexity** number of independent paths(if, while, for). **CC = E – N + 2**. E:edges. N:nodes. |. 1–5 = simple, 6–10 = moderate, 11+ = complex and risky
 
 Core Ideas: **Modularity**: Break software into smaller parts. **Cohesion**: Group related functions together. **Separation of Concerns**: Each part has one responsibility. **Abstraction/Information Hiding**: Hide inner workings. **Coupling**: Minimise dependencies between parts.
 
@@ -55,6 +50,3 @@ Components build Systems
 high cohesion: keeps related tasks together; separates unrelated ones; makes the code clearer and easier to manage. *Types of cohesion:* - Functional: Does one clear job or task. - Layer: Grouped by role or level in the system. - Communicational: Uses the same data. - Sequential: Output of one is input for the next. - Procedural: Steps must run in a set order. - Temporal: Happen at the same time or stage. - Utility: Mixed tools, not strongly related (low cohesion)
 
 **Reduce Coupling** when one part of your program relies on another part to work. *Types of cohesion:* - Content Coupling(worst): One component changes or depends on the internal code of another. - Common Coupling: Components share global data or files. - Control Coupling: One tells another what to do (passes control flags). - Stamp Coupling: Share a big data structure but only use parts of it. - Data Coupling(good): Share only the needed variables (e.g. function arguments) - Message Coupling(good): Communicate only through messages or function calls. - External Coupling: Depend on external tools or hardware (e.g. printers, sensors)
-
-***Unit Learning Outcomes (COMP1050)***
-ULO1: Work with version control, configuration management, unit/regression testing, issue tracking, and debugging tools. ULO2: Create a project plan. ULO3: Create and analyse design models. ULO4: Make engineering tradeoffs. ULO5: Demonstrate an understanding of software engineering culture and form camaraderie. 

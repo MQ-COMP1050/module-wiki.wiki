@@ -83,7 +83,8 @@ Components build Systems
 
 **Interface**: What data it receives and returns. What functions it offers. Good interface: simple, clear, minimal, and easy to use.
 
-**MVC** (Model–View–Controller): - Model = manages data and logic. - View = handles display/output. - Controller = processes user input.
+**Architecture**
+**MVC** (Model–View–Controller): - Model = manages data and logic. - View = handles display/output. - Controller = processes user input. **Layered Architecture**: System split into layers, layers can only communicate with adjacent layers. **Client-Server**: Clients send requests to a central server. **Peer-to-Peer**: Each node acts as both client and server. **Pipe and Filter**: data flows through a sequence of processing steps (filters) connected by pipes, with each filter transforming the data and passing it to the next.
 
 ***Software Design Principles***  Aim for low coupling and high cohesion
 

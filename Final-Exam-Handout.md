@@ -1,5 +1,6 @@
 - Software Engineering (SE) is the systematic application of engineering principles to develop software in a reliable and efficient manner.
-### SDLC (SOFTWARE DEVELOPMENT LIFE CYCLE)
+
+***SDLC (SOFTWARE DEVELOPMENT LIFE CYCLE)***
 
 **Process model** (like an instruction)
 - a reference set of ***best practices*** that can be used for both process ***improvement*** and process ***assessment*** does not define a process, but its ***characteristics***
@@ -7,7 +8,7 @@
 **Process** (actually do things)   a sequence of steps performed for a given purpose”
 - ***the set of activities*** performed to ***develop, maintain, and deliver*** a software solution
 
-### Models
+***Models***
 
 **Waterfall**: Requirement Gathering, Design, Implementation, Verification, Deployment, Maintenance
 
@@ -19,7 +20,8 @@
 
 **V model (tests)**: User acceptance, system, integration, unit testing
 
-### Agile 12 Principles  
+***Agile 12 Principles*** 
+
 **1**. Our highest priority is to satisfy the customer through early and continuous delivery of valuable software **2**. Welcome changing requirements, even ate in development. Agile process harness change for the customer’s competitive advantage **3**. Deliver working software frequently from a couple of weeks to a couple of months, with a preference to the shorter timescale **4**. Business people and developers must work together daily throughout the project **5**. Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done. **6**. The most efficient and effective method of conveying information to and within a development team is face-to-face conversation **7**. Working software is the primary measure of progress **8**. Agile processes promote sustainable development. The sponsors, developers and users should be able to maintenance a constant pace indefinitely **9**. Continuous attention to technical excellence and good design enhances agility **10**. Simplicity — the art of maximising the amount of work not done is essential **11**. The best architectures, requirements and designs emerge from self-organizing teams **12**. At regular intervals the team reflects on how to become more effective then tunes and adjusts its behavior accordingly.
 
 
@@ -32,54 +34,97 @@
 
 **KANBAN** (more flexible):[Cardboard, billboard] Backlog → To Do → In Progress → Review → Done.
 
-### Requirements
+***Requirements***
 **Functional** a feature or function that the system must perform.
 
 **Non-functional** quality or performance. HOW WELL the system does(how fast, how secure, how many users, how hot...)
 
 **Acceptance criteria**: ***GIVEN... WHEN... THEN...*** Detailed conditions that ensure that the requirements are met.
-**DoD** AC is part of dod. Establishes the criteria user story must meet, To be ready for release and deployment, Checklist, acceptance gate
-Element: Acceptance Criteria Met, Unit Tests Passed, Code Reviewed, Product Owner Acceptance
 
 **User stories**: As a ROLE I want to GOAL so that BENEFIT
 
 **Use case**: capture requirement, describe how users will perform tasks. Shows system behaviour from the user’s point of view.
 A simple sequence of steps that starts with a user’s goal and ends when the goal is completed. 
-Elements: Actor, Stakeholder, Primary Actor, Preconditions, Triggers, Main success scenarios [Basic Flow], Alternative paths [Alternative Flow]
+|Elements: Actor, Stakeholder, Primary Actor, Preconditions, Triggers, Main success scenarios [Basic Flow], Alternative paths [Alternative Flow]
 
 **Structure**: Theme = the big picture goal→ Made up of multiple Epic → Each Epic contains multiple Stories -> subtasks
 
-### Version Control
+***Version Control***
 
 **Github** is a control system that is distributed NOT localized | **Git** is the application, GitHub is a way to view/interact
 
 **Git commands**: git clone _url dir_| git add _file(s)_ | git commit | git status | git diff | git help _command_ | git pull | git push | git branch | git init | git reset | git checkout | git merge | git log | git tag
 
-Debugging methods; hand tracing | Using print statements | Debugger
+**Debugging methods**; hand tracing | Using print statements | Debugger
 
-Coding styles define; Naming (variable, classes, functions), indentation, brackets, documentation
+**Coding styles define**; Naming (variable, classes, functions), indentation, brackets, documentation
 
-Test format; ID | Objective | Environment | Steps | Expected outcome | Actual outcome | Pass/Fail status
+*** Testing ***
 
-Acceptance testing; tests if a system meets customer expectations | System testing; Comprehensive testing of functional and non functional requirements | Integration testing; Tests combination of individual modules to form larger sub systems | Unit testing; tests individual program units such as functions or methods, in isolation
+**Test format**; ID | Objective | Environment | Steps | Expected outcome | Actual outcome | Pass/Fail status
 
-Test Driven Development (TDD) is writing a test to fail, write the minimum code, run all tests, refactor code
+**Acceptance testing**; tests if a system meets customer expectations | **System testing**; Comprehensive testing of functional and non functional requirements | **Integration testing**; Tests combination of individual modules to form larger sub systems | **Unit testing**; tests individual program units such as functions or methods, in isolation
 
-Definition of Done (DoD; Criteria to determine whether a task is actually completed | Defined by the team 
+**Test Driven Development (TDD)** is writing a test to fail, write the minimum code, run all tests, refactor code (Red -> Green ->Refactor)
+
+**DoD** Definition of Done (DoD; Criteria to determine whether a task is actually completed | Defined by the team | 
+DoD includes: Acceptance Criteria Met, Unit Tests Passed, Code Reviewed, Product Owner Acceptance
+DoD (user story)[for one task] checks if one feature is fully complete (tests passed, code reviewed, criteria met).
+DoD (sprint confirms) [for whole sprint or release] all stories in the sprint are done and the product is ready to release.
 
 **System** = Is divided into subsytems - **Subsystem** = Can be divided up into packages - **Package** = divided up into classes - **Class** = functionality divided into different methods - **Distrubuted system** = is divided into clients and servers.
 
-Testing Techniques: Black-box testing: input/output only without knowing internal code - White-box testing: internal logic (if, loops) 
+**Testing Techniques**: Black-box testing: input/output only without knowing internal code - White-box testing: internal logic (if, loops) 
 
-### Key Testing Types 
+***Key Testing Types***
+
 Unit testing: tests smallest units (funcs/methods) - Integration testing: tests module interactions - System testing: tests full system vs requirements - Acceptance testing: does system meet user needs? - Regression testing: new changes/break anything?
 
 **Testing artifacts** Test case: specific scenario - Test suite: group of cases - Test data: input values - Test config: how to run tests - Test result: pass/fail output
 
-### Code Coverage Types 
+**Test selection**
+Equivalence Class Partitioning (**ECP**):Group inputs into valid and invalid categories, and test one value from each group. |
+Boundary Value Analysis (**BVA**):Test the values at the edges (just below, on, and just above) of valid input ranges.
+
+***Code Coverage Types***
+
 Line: have all lines run at least once? - Branch: have both true/false paths run? - Path: all code paths incl. loops/branches? - Function: was each function called? - Condition: did each part of complex conditions (e.g. A && B) run both T/F?
 
-**Code Review types** Peer Review = team review - Pair Programming = devs code together
+**Statement Coverage**: Tests whether every line of code (statement) is executed at least once. | **Branch Coverage**:Tests whether every possible decision (true/false in if/else) is taken at least once.
 
-### Unit Learning Outcomes (COMP1050)
+**Code Review types** Peer Review = team review - Pair Programming = devs code together - code walkthrough
+
+**Refactoring** improve code quality: no new feature; no change what the code does; often refactor after getting tests to pass
+
+**Cyclomatic Complexity** number of independent paths(if, while, for). **CC = E – N + 2**. E:edges. N:nodes. |. 1–5 = simple, 6–10 = moderate, 11+ = complex and risky
+
+***Architecture***
+
+Core Ideas: **Modularity**: Break software into smaller parts. **Cohesion**: Group related functions together.
+**Separation of Concerns**: Each part has one responsibility.
+**Abstraction/Information Hiding**: Hide inner workings.
+**Coupling**: Minimise dependencies between parts.
+
+Components build Systems
+**Relationships**: Part-of (Subcomponent-of), Used-by, Extension-of, Depends-on, Inter-acts-with, Composed-of
+**Components**: Control signals, Shared data, Message call, Events, Passed Data, Publish/Subscribe
+
+**Interface**: What data it receives and returns. What functions it offers. Good interface: simple, clear, minimal, and easy to use.
+
+**MVC** (Model–View–Controller): - Model = manages data and logic. - View = handles display/output. - Controller = processes user input.
+
+***Software Design Principles***  Aim for low coupling and high cohesion
+
+**Divide and Conquer**: break a big prob to smaller (system → subsystems → packages → classes → methods)
+
+**Increase Cohesion** 
+high cohesion: keeps related tasks together; separates unrelated ones; makes the code clearer and easier to manage.
+
+*Types of cohesion:* - Functional: Does one clear job or task. - Layer: Grouped by role or level in the system. - Communicational: Uses the same data. - Sequential: Output of one is input for the next. - Procedural: Steps must run in a set order. - Temporal: Happen at the same time or stage. - Utility: Mixed tools, not strongly related (low cohesion)
+
+**Reduce Coupling** when one part of your program relies on another part to work.
+
+*Types of cohesion:* - Content Coupling(worst): One component changes or depends on the internal code of another. - Common Coupling: Components share global data or files. - Control Coupling: One tells another what to do (passes control flags). - Stamp Coupling: Share a big data structure but only use parts of it. - Data Coupling(good): Share only the needed variables (e.g. function arguments) - Message Coupling(good): Communicate only through messages or function calls. - External Coupling: Depend on external tools or hardware (e.g. printers, sensors)
+
+***Unit Learning Outcomes (COMP1050)***
 ULO1: Work with version control, configuration management, unit/regression testing, issue tracking, and debugging tools. ULO2: Create a project plan. ULO3: Create and analyse design models. ULO4: Make engineering tradeoffs. ULO5: Demonstrate an understanding of software engineering culture and form camaraderie. 

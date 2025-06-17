@@ -1,14 +1,6 @@
-- Software Engineering (SE) is the systematic application of engineering principles to develop software in a reliable and efficient manner.
+**Process model** (like an instruction) - a reference set of ***best practices*** that can be used for both process ***improvement*** and process ***assessment*** does not define a process, but its ***characteristics***
 
-***SDLC (SOFTWARE DEVELOPMENT LIFE CYCLE)***
-
-**Process model** (like an instruction)
-- a reference set of ***best practices*** that can be used for both process ***improvement*** and process ***assessment*** does not define a process, but its ***characteristics***
-
-**Process** (actually do things)   a sequence of steps performed for a given purpose”
-- ***the set of activities*** performed to ***develop, maintain, and deliver*** a software solution
-
-***Models***
+**Process** (actually do things)   a sequence of steps performed for a given purpose” - ***the set of activities*** performed to ***develop, maintain, and deliver*** a software solution
 
 **Waterfall**: Requirement Gathering, Design, Implementation, Verification, Deployment, Maintenance
 
@@ -23,8 +15,6 @@
 ***Agile 12 Principles*** 
 
 **1**. Our highest priority is to satisfy the customer through early and continuous delivery of valuable software **2**. Welcome changing requirements, even ate in development. Agile process harness change for the customer’s competitive advantage **3**. Deliver working software frequently from a couple of weeks to a couple of months, with a preference to the shorter timescale **4**. Business people and developers must work together daily throughout the project **5**. Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done. **6**. The most efficient and effective method of conveying information to and within a development team is face-to-face conversation **7**. Working software is the primary measure of progress **8**. Agile processes promote sustainable development. The sponsors, developers and users should be able to maintenance a constant pace indefinitely **9**. Continuous attention to technical excellence and good design enhances agility **10**. Simplicity — the art of maximising the amount of work not done is essential **11**. The best architectures, requirements and designs emerge from self-organizing teams **12**. At regular intervals the team reflects on how to become more effective then tunes and adjusts its behavior accordingly.
-
-
 
 **Common practices** consist of Scrum meetings, sprints, pair programming, retrospectives, coding standards, refactoring, Test-First and Test-Driven Development
 
@@ -47,19 +37,11 @@
 A simple sequence of steps that starts with a user’s goal and ends when the goal is completed. 
 |Elements: Actor, Stakeholder, Primary Actor, Preconditions, Triggers, Main success scenarios [Basic Flow], Alternative paths [Alternative Flow]
 
-**Structure**: Theme = the big picture goal→ Made up of multiple Epic → Each Epic contains multiple Stories -> subtasks
-
-***Version Control***
-
 **Github** is a control system that is distributed NOT localized | **Git** is the application, GitHub is a way to view/interact
 
 **Git commands**: git clone _url dir_| git add _file(s)_ | git commit | git status | git diff | git help _command_ | git pull | git push | git branch | git init | git reset | git checkout | git merge | git log | git tag
 
-**Debugging methods**; hand tracing | Using print statements | Debugger
-
 **Coding styles define**; Naming (variable, classes, functions), indentation, brackets, documentation
-
-*** Testing ***
 
 **Test format**; ID | Objective | Environment | Steps | Expected outcome | Actual outcome | Pass/Fail status
 
@@ -67,18 +49,13 @@ A simple sequence of steps that starts with a user’s goal and ends when the go
 
 **Test Driven Development (TDD)** is writing a test to fail, write the minimum code, run all tests, refactor code (Red -> Green ->Refactor)
 
-**DoD** Definition of Done (DoD; Criteria to determine whether a task is actually completed | Defined by the team | 
-DoD includes: Acceptance Criteria Met, Unit Tests Passed, Code Reviewed, Product Owner Acceptance
-DoD (user story)[for one task] checks if one feature is fully complete (tests passed, code reviewed, criteria met).
-DoD (sprint confirms) [for whole sprint or release] all stories in the sprint are done and the product is ready to release.
+**DoD** Definition of Done (DoD; Criteria to determine whether a task is actually completed | Defined by the team |  DoD includes: Acceptance Criteria Met, Unit Tests Passed, Code Reviewed, Product Owner Acceptance DoD (user story)[for one task] checks if one feature is fully complete (tests passed, code reviewed, criteria met). DoD (sprint confirms) [for whole sprint or release] all stories in the sprint are done and the product is ready to release.
 
 **System** = Is divided into subsytems - **Subsystem** = Can be divided up into packages - **Package** = divided up into classes - **Class** = functionality divided into different methods - **Distrubuted system** = is divided into clients and servers.
 
 **Testing Techniques**: Black-box testing: input/output only without knowing internal code - White-box testing: internal logic (if, loops) 
 
-***Key Testing Types***
-
-Unit testing: tests smallest units (funcs/methods) - Integration testing: tests module interactions - System testing: tests full system vs requirements - Acceptance testing: does system meet user needs? - Regression testing: new changes/break anything?
+**Unit testing:** tests smallest units (funcs/methods) - **Integration testing:** tests module interactions - **System testing:** tests full system vs requirements - **Acceptance testing:** does system meet user needs? - **Regression testing:** new changes/break anything?
 
 **Testing artifacts** Test case: specific scenario - Test suite: group of cases - Test data: input values - Test config: how to run tests - Test result: pass/fail output
 
@@ -98,12 +75,7 @@ Line: have all lines run at least once? - Branch: have both true/false paths run
 
 **Cyclomatic Complexity** number of independent paths(if, while, for). **CC = E – N + 2**. E:edges. N:nodes. |. 1–5 = simple, 6–10 = moderate, 11+ = complex and risky
 
-***Architecture***
-
-Core Ideas: **Modularity**: Break software into smaller parts. **Cohesion**: Group related functions together.
-**Separation of Concerns**: Each part has one responsibility.
-**Abstraction/Information Hiding**: Hide inner workings.
-**Coupling**: Minimise dependencies between parts.
+Core Ideas: **Modularity**: Break software into smaller parts. **Cohesion**: Group related functions together. **Separation of Concerns**: Each part has one responsibility. **Abstraction/Information Hiding**: Hide inner workings. **Coupling**: Minimise dependencies between parts.
 
 Components build Systems
 **Relationships**: Part-of (Subcomponent-of), Used-by, Extension-of, Depends-on, Inter-acts-with, Composed-of

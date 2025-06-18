@@ -13,20 +13,24 @@ ULO1: Work with version control, configuration management, unit/regression testi
 
 **Scrum roles**: Project owner(chooses and prioritises features), Scrum master(track the team and removes blockers), Customer(feedback), Team(builds and tests features).  **Scrum board**: Backlog view(all tasks), Sprint view(current), includes ToDo, InProgress, Done.
 **KANBAN** (more flexible):[Cardboard, billboard] Backlog → To Do → In Progress → Review → Done.
+
 **Acceptance criteria**: ***GIVEN... WHEN... THEN...*** Detailed conditions that ensure that the requirements are met.
 **User stories**: As a ROLE I want to GOAL so that BENEFIT. Brief, simple description of feature told from the perspective of the user.
 **Use case**: capture requirement, describe how users will perform tasks. Shows system behaviour from the user’s point of view.
 A simple sequence of steps that starts with a user’s goal and ends when the goal is completed. 
 |Elements: Actor, Stakeholder, Primary Actor, Preconditions, Triggers, Main success scenarios [Basic Flow], Alternative paths [Alternative Flow]
-**Test format**; ID | Objective | Environment | Steps | Expected outcome | Actual outcome | Pass/Fail status
-**Acceptance testing**; tests if a system meets customer expectations | **System testing**; Comprehensive testing of functional and non functional requirements | **Integration testing**; Tests combination of individual modules to form larger sub systems | **Unit testing**; tests individual program units such as functions or methods, in isolation **Test Driven Development (TDD)** is writing a test to fail, write the minimum code, run all tests, refactor code (Red -> Green ->Refactor)
 
-**DoD** Definition of Done (DoD; Criteria to determine whether a task is actually completed | Defined by the team |  DoD includes: Acceptance Criteria Met, Unit Tests Passed, Code Reviewed, Product Owner Acceptance DoD (user story)[for one task] checks if one feature is fully complete (tests passed, code reviewed, criteria met). DoD (sprint confirms) [for whole sprint or release] all stories in the sprint are done and the product is ready to release.
+**Test format**; ID | Objective | Environment | Steps | Expected outcome | Actual outcome | Pass/Fail status
+**Acceptance testing**; tests if a system meets customer expectations | **System testing**; Comprehensive testing of functional and non functional requirements | **Integration testing**; Tests combination of individual modules to form larger sub systems | **Unit testing**; tests individual program units such as functions or methods, in isolation 
+
+**Test Driven Development (TDD)** is writing a test to fail, write the minimum code, run all tests, refactor code (Red -> Green ->Refactor)
+**DoD** Definition of Done: Criteria to determine whether a task is actually completed | Defined by the team |  DoD includes: Acceptance Criteria Met, Unit Tests Passed, Code Reviewed, Product Owner Acceptance DoD (user story)[for one task] checks if one feature is fully complete (tests passed, code reviewed, criteria met). DoD (sprint confirms) [for whole sprint or release] all stories in the sprint are done and the product is ready to release.
 
 **System** = Is divided into subsytems - **Subsystem** = Can be divided up into packages - **Package** = divided up into classes - **Class** = functionality divided into different methods - **Distrubuted system** = is divided into clients and servers.
 
-**Testing Techniques**: Black-box testing: input/output only without knowing internal code - White-box testing: internal logic (if, loops) **Unit testing:** tests smallest units (funcs/methods) - **Integration testing:** tests module interactions - **System testing:** tests full system vs requirements - **Acceptance testing:** does system meet user needs? - **Regression testing:** new changes/break anything? **Testing artifacts** Test case: specific scenario - Test suite: group of cases - Test data: input values - Test config: how to run tests - Test result: pass/fail output **Test selection** Equivalence Class Partitioning (**ECP**):Group inputs into valid and invalid categories, and test one value from each group. |
-Boundary Value Analysis (**BVA**):Test the values at the edges (just below, on, and just above) of valid input ranges.
+**Testing Techniques**: Black-box testing: input/output only without knowing internal code - White-box testing: internal logic (if, loops) **Unit testing:** tests smallest units (funcs/methods) - **Integration testing:** tests module interactions - **System testing:** tests full system vs requirements - **Acceptance testing:** does system meet user needs? - **Regression testing:** new changes/break anything? 
+
+**Testing artifacts** Test case: specific scenario - Test suite: group of related cases - Test data(vector): input values - Test config(environment): how to run tests - Test result: pass/fail output **Test selection** Equivalence Class Partitioning (**ECP**):Group inputs into valid and invalid categories, and test one value from each group. |  Boundary Value Analysis (**BVA**):Test the values at the edges (just below, on, and just above) of valid input ranges.
 
 **Code coverage types** - Line: have all lines run at least once? - Branch: have both true/false paths run? - Path: all code paths incl. loops/branches? - Function: was each function called? - Condition: did each part of complex conditions (e.g. A && B) run both T/F? **Statement Coverage**: Tests whether every line of code (statement) is executed at least once. | **Branch Coverage**:Tests whether every possible decision (true/false in if/else) is taken at least once. **Code Review types** Peer Review = team review - Pair Programming = devs code together - code walkthrough **Refactoring** improve code quality: no new feature; no change what the code does; often refactor after getting tests to pass **Cyclomatic Complexity** number of independent paths(if, while, for). **CC = E – N + 2**. E:edges. N:nodes. |. 1–5 = simple, 6–10 = moderate, 11+ = complex and risky
 
@@ -43,6 +47,22 @@ Components build Systems
 
 **Reduce Coupling** when one part of your program relies on another part to work. *Types of cohesion:* - Content Coupling(worst): One component changes or depends on the internal code of another. - Common Coupling: Components share global data or files. - Control Coupling: One tells another what to do (passes control flags). - Stamp Coupling: Share a big data structure but only use parts of it. - Data Coupling(good): Share only the needed variables (e.g. function arguments) - Message Coupling(good): Communicate only through messages or function calls. - External Coupling: Depend on external tools or hardware (e.g. printers, sensors)
 
-**ACS Professional Conduct** 1)*Primacy of the public interest*: place interests of the public above others 2)*Enhancement of quality of life* 3)*Honesty* 4)*Competence* 5)*Professional development*: enhance own and staff professional development 6)*Professionalism*: overall
+**ACS Professional Conduct** 1)*Primacy of the public interest*: place interests of the public above others (Public, privacy, safety, law, conflict of interest, legal, security, environment) 2)*Enhancement of quality of life*: Improve people’s well-being, especially disadvantaged (Quality of life, dignity, fairness, accessibility, disability, health, well-being) 3)*Honesty* (Mislead, credit, plagiarism, facts vs opinions, truth, transparency) 4)*Competence*: Only do what you're skilled for, ask for help if unsure (Capable, qualified, safe work, limits, standards, advice) 5)*Professional development*: enhance own and staff professional development(Training, upskill, education, learning, support, development) 6)*Professionalism*: Be respectful, ethical, inclusive, protect the profession’s reputation(Respect, diversity, discrimination, ethics, fairness, reputation, collaboration)
 
-**System vs Configuration**: *System*: what it does in general *System configuration*: what are the environment for the system to run the software, for example, **configuration items**: ***hardware, software, documentation, data***; all these things are needed to be configured for operational software. 
+**System vs Configuration**: *System*: what it does in general. |  *System configuration*: what are the environment for the system to run the software, for example, **configuration items**: ***hardware, software, documentation, data***; all these things are needed to be configured for operational software. |  software system can have many different configurations (e.g., dev, test, production)  |  Changing the configuration (like updating a database or OS) can affect how the system behaves.  |  Configurations are often recorded in version-controlled files (like config.yaml, .env, etc.)
+
+**Requirement traceability** The ability to track each requirement from its origin to implementation and testing — and back again.  *Type*: Forward traceability: From requirement → design → code → test.   |   Backward traceability: From test → code → design → requirement. |  P: Ensures all features meet user needs; Helps manage and assess changes; Confirms product meets all requirements
+
+**Code of Ethics**
+1.*Demonstrate integrity*: - Act on the basis of a well-informed conscience. - Be honest and trustworthy. - Respect the dignity of all persons.
+2.*Practise competently*: - Maintain and develop knowledge and skills. - Represent areas of competence objectively. - Act on the basis of adequate knowledge.
+3.*Exercise leadership*: - Uphold the reputation and trustworthiness of the practice of engineering. - Support and encourage diversity. - Make reasonable efforts to communicate honestly and effectively to all stakeholders, taking into account the reliance of others on engineering expertise.
+4.*Promote sustainability*: - Engage responsibly with the community and other stakeholders - Practise engineering to foster the health, safety and wellbeing of the community and the environment. - Balance the needs of the present with the needs of future generations. 
+
+**ACS Code of Professional Ethics**
+1.*Honesty*: Be truthful and transparent; don’t mislead or withhold important info. (Truth, transparency, misrepresentation, whistleblowing, openness)
+2.*Trustworthiness*: Be accountable, competent, fair, and protect privacy and security. (Accountability, promises, privacy, conflict of interest, secure, responsible)
+3.*Respect for Others*: Treat people fairly, promote inclusion, avoid harm, and respect IP and opinions. (Inclusion, fairness, diversity, discrimination, dignity, opinions, IP rights)
+4.*Respect for the Profession*: Promote sustainability, education, public good, and the profession's image. (Environmental, mentoring, reputation, innovation, community, lifelong learning)
+
+

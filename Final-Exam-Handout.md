@@ -8,15 +8,12 @@ ULO1: Work with version control, configuration management, unit/regression testi
 **Agile 12 principles** **1**. Our highest priority is to satisfy the customer through early and continuous delivery of valuable software **2**. Welcome changing requirements, even ate in development. Agile process harness change for the customer’s competitive advantage **3**. Deliver working software frequently from a couple of weeks to a couple of months, with a preference to the shorter timescale **4**. Business people and developers must work together daily throughout the project **5**. Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done. **6**. The most efficient and effective method of conveying information to and within a development team is face-to-face conversation **7**. Working software is the primary measure of progress **8**. Agile processes promote sustainable development. The sponsors, developers and users should be able to maintenance a constant pace indefinitely **9**. Continuous attention to technical excellence and good design enhances agility **10**. Simplicity — the art of maximising the amount of work not done is essential **11**. The best architectures, requirements and designs emerge from self-organizing teams **12**. At regular intervals the team reflects on how to become more effective then tunes and adjusts its behavior accordingly. **Common practices** consist of Scrum meetings, sprints, pair programming, retrospectives, coding standards, refactoring, Test-First and Test-Driven Development
 
 **Scrum roles**: Project owner(chooses and prioritises features), Scrum master(track the team and removes blockers), Customer(feedback), Team(builds and tests features).  **Scrum board**: Backlog view(all tasks), Sprint view(current), includes ToDo, InProgress, Done.
-
 **KANBAN** (more flexible):[Cardboard, billboard] Backlog → To Do → In Progress → Review → Done.
 
 **Functional** a feature or function that the system must perform. **Non-functional** quality or performance. HOW WELL the system does(how fast, how secure, how many users, how hot...)
 
 **Acceptance criteria**: ***GIVEN... WHEN... THEN...*** Detailed conditions that ensure that the requirements are met.
-
-**User stories**: As a ROLE I want to GOAL so that BENEFIT
-
+**User stories**: As a ROLE I want to GOAL so that BENEFIT. Brief, simple description of feature told from the perspective of the user.
 **Use case**: capture requirement, describe how users will perform tasks. Shows system behaviour from the user’s point of view.
 A simple sequence of steps that starts with a user’s goal and ends when the goal is completed. 
 |Elements: Actor, Stakeholder, Primary Actor, Preconditions, Triggers, Main success scenarios [Basic Flow], Alternative paths [Alternative Flow]
